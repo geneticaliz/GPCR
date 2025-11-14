@@ -1,0 +1,24 @@
+flowchart TD
+    subgraph A [输入: 研究瓶颈]
+        A1[天然OR]
+        A2[“<b>表达量极低</b><br>结构不稳定<br>难以纯化”]
+    end
+
+    subgraph B [核心方法: 共识序列工程]
+        B1[“OR亚家族<br>（如OR51）”]
+        B2[“多序列比对<br>与共识设计”]
+        B3[“共识OR<br>(consOR)”]
+    end
+
+    C["“远古祖先”特性<br>高稳定性 & 高表达性"]
+
+    subgraph D [输出: 理想研究模板]
+        D1[“<b>高表达量</b>”]
+        D2[“<b>与天然OR<br>高度相似</b>”]
+        D3[“可用于<br>结构解析”]
+    end
+
+    A1 --> A2
+    A2 --> B
+    B1 --> B2 --> B3 --> C --> D
+    D --> D1 & D2 & D3
